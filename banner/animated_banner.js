@@ -796,7 +796,7 @@ if (reversed == null) { reversed = false; }
 		this.ShopNow_Button1.cursor = "pointer";
 		
 		this.ShopNow_Button1.addEventListener("click", function() {
-		    window.open("checkout.html", "_blank");
+		    window.open("https://www.adidas.com.ph/search?q=Adidas%20Tokyo%20Shoes", "_blank");
 		});
 	}
 
