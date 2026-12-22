@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADIDAS | Shoe Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="announcement">
+        <p id="promoText">STEP INTO YOUR STYLE.</p>
+    </div>
+
+    <header class="header">
+        <nav class="navbar">
+            <a href="#home" class="logo">
+                <img src="images/logo.png" alt="Brand Logo">
+                <span>ADIDAS</span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">HOME</a></li>
+                <li><a href="#about">ABOUT</a></li>
+                <li><a href="#products">COLLECTION</a></li>
+                <li><a href="#promotion">PROMOTION</a></li>
+                <li><a href="#contact">CONTACT</a></li>
+            </ul>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">GET YOURS!</p>
+                <h1>STEP<br>INTO YOUR<br>STYLE.</h1>
+                <p class="hero-description">
+                    Make every outfit count with footwear that speaks for your style. Discover fresh designs, bold details, and comfort made for everyday wear.
+                </p>
+                <a href="https://www.adidas.com.ph/search?q=Adidas%20Tokyo%20Shoes" class="btn" target="_blank" rel="noopener noreferrer">
+                    SHOP NOW
+                </a>
+            </div>
+
+            <div class="hero-image">
+                <img src="images/shoe2.png" alt="Green Tokyo Shoes">
+            </div>
+
+            <div class="hero-decoration">01 / NEW COLLECTION</div>
+        </section>
+
+        <section class="about section" id="about">
+            <div class="section-heading">
+                <p class="eyebrow">ABOUT THE BRAND</p>
+                <h2>More than just footwear, we create shoes that bring together comfort, quality, and modern style.</h2>
+            </div>
+
+            <p class="about-description">
+                Featuring a sleek, low-profile silhouette and a classic retro-inspired design, these sneakers combine timeless aesthetics with everyday versatility. The green colorway adds a bold yet stylish accent to any outfit, making them perfect for casual wear and streetwear looks.
+            </p>
+        </section>
+
+        <section class="products section" id="products">
+            <div class="section-heading">
+                <p class="eyebrow">FIND YOUR STYLE</p>
+                <h2>OUR COLLECTION</h2>
+            </div>
+
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/shoe2.png" alt="Green Tokyo Shoes">
+                    </div>
+                    <h3>GREEN TOKYO SHOES</h3>
+                    <p>Slip into retro style with the adidas Tokyo shoes. The lightweight nylon upper has a slim, low-profile build that's vintage and modern at the same time. Underneath, a rubber outsole provides great grip so you can stroll with confidence. Lace up these trainers, and move seamlessly from work to weekend and every casual occasion in between.</p>
+                    <span class="price">₱ 6,000.00</span>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/shoe1.png" alt="Leopard Tokyo Shoes">
+                    </div>
+                    <h3>LEOPARD TOKYO SHOES</h3>
+                    <p>The leather upper is comfortable and creates a retro-sporty look, rounded off by the adidas Tokyo branding on the quarter back and the branding on the tongue of the shoe. Featuring a synthetic lining for a cosy feel.</p>
+                    <span class="price">₱ 6,000.00</span>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/shoe3.png" alt="Cream Tokyo Shoes">
+                    </div>
+                    <h3>CREAM TOKYO SHOES</h3>
+                    <p>Designed with a cold cement construction to provide stability for your feet. The rubber outsole provides reliable traction on diverse road surfaces, while the laces offer a secure fit, allowing you to move with confidence.</p>
+                    <span class="price">₱ 6,000.00</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="promotion section" id="promotion">
+            <div class="section-heading">
+                <p class="eyebrow">SPECIAL FEATURE</p>
+                <h2>OUR LATEST PROMOTION</h2>
+                <p>Watch our latest promotional advertisement.</p>
+            </div>
+
+            <div class="banner-container">
+                <iframe src="banner/banner.html" title="Animated Shoe Advertisement" width="100%" height="300" scrolling="no" allowfullscreen></iframe>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <h2>ADIDAS</h2>
+            <p>STEP INTO YOUR STYLE</p>
+            <div class="footer-links">
+                <a href="https://www.facebook.com/share/1ExgzgiRun/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">FACEBOOK</a>
+                <a href="https://www.instagram.com/adidas" target="_blank" rel="noopener noreferrer">INSTAGRAM</a>
+                <a href="https://www.adidas.com" target="_blank" rel="noopener noreferrer">CONTACT US</a>
+            </div>
+        </div>
+        <p class="copyright">© <span id="currentYear">2026</span> ADIDAS. ALL RIGHTS RESERVED.</p>
+    </footer>
+
+    <button id="backToTop" aria-label="Back to top"></button>
+    <script src="script.js"></script>
+</body>
+</html>
